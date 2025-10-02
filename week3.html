@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Week 3</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: blue;
+    }
+
+    /* pseudo-classes */
+    nav a:hover {
+      color: red;
+    }
+    nav a:visited {
+      color: purple;
+    }
+
+    /* class */
+    .about {
+      background-color: #f0f0f0;
+      padding: 10px;
+    }
+
+    /* id */
+    #quote {
+      font-style: italic;
+      color: gray;
+      margin: 15px 0;
+    }
+
+    /* first and last child */
+    ul.skills li:first-child {
+      color: green;
+    }
+    ul.skills li:last-child {
+      color: blue;
+    }
+
+    /* focus style */
+    input:focus, textarea:focus {
+      border: 2px solid orange;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Profile</h1>
+    <img src="d:\kuliah\FOTO.jpg" alt="My Profile Picture" width="120">
+  </header>
+
+  <nav>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Halo, saya mahasiswa yang sedang belajar Web Development. Saya suka coding dan membuat website sederhana.</p>
+  </section>
+
+  <section id="quote">
+    <p>"Belajar itu tidak ada habisnya."</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+</body>
+</html>
